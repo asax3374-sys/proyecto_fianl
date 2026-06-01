@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef3f8;
+}
+
+.contenedor-login {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.formulario {
+    width: 380px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.15);
+}
+
+.formulario h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #003366;
+}
+
+.formulario label {
+    font-weight: bold;
+    display: block;
+    margin-top: 12px;
+}
+
+.formulario input,
+.formulario select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.formulario button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: #003366;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.formulario button:hover {
+    background: #00509e;
+}
+
+.formulario p {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.formulario a {
+    color: #003366;
+    font-weight: bold;
+}
+
+.error {
+    background: #ffd6d6;
+    color: #900;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.success {
+    background: #d6ffd9;
+    color: #087a1b;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.dashboard {
+    width: 80%;
+    margin: 60px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.12);
+}
+
+.dashboard h1 {
+    color: #003366;
+    margin-bottom: 20px;
+}
+
+.menu {
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.menu a {
+    text-decoration: none;
+    background: #003366;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 8px;
+}
+
+.menu a:hover {
+    background: #00509e;
+}
+
+.menu .salir {
+    background: #b30000;
+}
+
+.menu .salir:hover {
+    background: #e60000;
+}
